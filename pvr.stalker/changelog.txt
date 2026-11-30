@@ -1,3 +1,6 @@
+23.0.0
+- Initial Kodi v23 Q release
+
 v22.2.6
 - Updated zlib from 1.3.1 to 1.3.2
 - Updated JsonCpp from 1.8.3 to 1.9.8
